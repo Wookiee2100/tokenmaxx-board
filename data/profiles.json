@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T03:48:03.920Z",
+  "updatedAt": "2026-12-19T14:57:00.522Z",
   "profiles": [
     {
       "id": "elias-george",
@@ -305,6 +305,21 @@
       "currentStreak": 38,
       "longestStreak": 38,
       "activitySeed": 1494
+    },
+    {
+      "id": "wookiee",
+      "name": "Wookiee",
+      "handle": "@wookieeeee",
+      "location": "",
+      "country": "",
+      "countryCode": "",
+      "flag": "",
+      "lifetimeTokens": 6500000000,
+      "peakTokens": 621100000,
+      "longestTaskMinutes": 686,
+      "currentStreak": 8,
+      "longestStreak": 31,
+      "activitySeed": 755
     },
     {
       "id": "lordboba",
